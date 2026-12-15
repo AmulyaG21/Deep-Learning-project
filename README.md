@@ -76,49 +76,6 @@ Running **Sections 8–9** in the notebook also renders the Stage 1 + Stage 2 tr
 
 ---
 
-## Getting Started
-
-### Option 1: Run Locally
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/AmulyaG21/Deep-Learning-project.git
-   cd Deep-Learning-project
-   ```
-
-2. **Create a virtual environment and install dependencies**
-   ```bash
-   python -m venv .venv
-   # Windows
-   .venv\Scripts\activate
-   # macOS / Linux
-   source .venv/bin/activate
-
-   pip install -r requirements.txt
-   ```
-   *(Optional)* To render the model architecture diagram via `plot_model`, install [Graphviz](https://graphviz.org/download/) on your system in addition to `pydot`.
-
-3. **Add the UTKFace dataset**
-   Download `jangedoo/utkface-new` from Kaggle and extract it so images are located at one of:
-   - `./utkface_dataset/UTKFace`
-   - `./UTKFace`
-   - `./data/UTKFace`
-
-4. **Run the notebook**
-   ```bash
-   jupyter notebook complete_age_gender_ethnicity.ipynb
-   ```
-   The best checkpoint is saved automatically to `models/age_gender_ethnicity_best.keras`.
-
-### Option 2: Run in Google Colab
-
-1. Upload `complete_age_gender_ethnicity.ipynb` to Google Colab (or open it directly from your GitHub repository) and select a **GPU runtime** (`Runtime` → `Change runtime type` → `T4 GPU`).
-2. In **Section 2**, either:
-   - Uncomment **Option A** to download the dataset directly from Kaggle using your `kaggle.json` API token, **or**
-   - Keep **Option B** to mount Google Drive with the dataset at `/content/drive/MyDrive/utkface_dataset/UTKFace`.
-3. Run all cells sequentially.
-
----
 
 ## Inference on Custom Photos
 
@@ -146,7 +103,3 @@ Running **Sections 8–9** of the notebook generates:
 - Visual sample predictions comparing ground truth vs. model output
 
 ---
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
